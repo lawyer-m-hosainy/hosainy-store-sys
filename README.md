@@ -21,3 +21,4 @@ npm run build     # vite build -> يحدّث dist/
 - `main.js`, `preload.js`, `storage-handlers.js` — طبقة Electron ومسؤولة عن فتح النافذة والحفظ المحلي للبيانات
 - `dist/` — نسخة مبنية جاهزة من الواجهة (تُحمَّل مباشرة عند التشغيل)
 - `تشغيل البرنامج.bat` / `تشغيل-mac-linux.sh` — سكربتات تشغيل جاهزة للمستخدم النهائي (تعمل `npm install` ثم `npm start`)
+- `products/` — منتجات رقمية مستقلة أخرى (one-time purchase)، مش جزء من برنامج المكتبة ده — راجع [`products/README.md`](./products/README.md)

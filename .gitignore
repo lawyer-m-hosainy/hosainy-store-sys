@@ -1,1 +1,10 @@
 node_modules/
+
+# Python (products/)
+__pycache__/
+*.pyc
+*.spec
+products/*/build/
+products/*/dist/
+.venv/
+venv/
